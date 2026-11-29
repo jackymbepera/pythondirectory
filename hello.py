@@ -16,6 +16,8 @@ z=int(input('enter ur score in english '))
 
 score =x+y+z
 
+
+
 average=score/3
 
 
@@ -24,4 +26,7 @@ print ("age",age )
 print ("your total score is ",score )
 
 print ("your average is ",average )
+
+
+
 

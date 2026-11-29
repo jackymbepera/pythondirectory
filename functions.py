@@ -8,21 +8,20 @@ def happy_birthday(name,age):
 
 happy_birthday("joe","23")
 
+
 happy_birthday("jack","45")
 
 
 happy_birthday("hellen","67")
 
 #invoice
-def my_invoice(name,money,date):
-    
-    return(f"{name} " f"{money}" f"{date}") 
-invoice=my_invoice("jack" ,"$500",2/23/2200)
+def my_invoice(name,money,date): 
+    return(f"{name} " f"{money} " f"{date}") 
+invoice=my_invoice("jack" ,"$500","2/23/2200")
 print(invoice)
 
 #employee salary calculator
 def total_salary(name,salary):
-
 
     
     basic_salary=int(input("enter your basic salary"))
@@ -36,7 +35,10 @@ def total_salary(name,salary):
 name=input("enter your name")
 
 
-print(total_salary("name","salary"))
+print(total_salary(name,"salary"))
+
+
+
 
 
 
