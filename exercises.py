@@ -28,14 +28,31 @@ else:
 
 #PASSWORD CHECKER
 passkey="python@123"
-password=input("enter your password")
+password=input("enter your password ")
 while True:    
  if passkey==password:
       print("access granted")
  else:
-      print ("enter the correct password")
+       print ("enter the correct password")
+ break
 
+#HAPPY BIRTHDAY
+def happy_birthday(name,age):
+     print(f"happy birthay {name}") 
+     print(f"happy birthay to you ") 
+     print(f"you are {age}years old ") 
+     print("congratulatins")
+     
+birthday={
+      "name1":{"name":"jack" ,"age":23},
+      "name2":{"name":"joe" ,"age":22},
+      "name3":{"name":"kelly" ,"age":24}
+               }
 
+for name in birthday.values():
+      
+ happy_birthday(name["name"] , name["age"])
 
+     
     
     
