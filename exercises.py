@@ -1,63 +1,63 @@
 #NUMBER VALIDATION
 
 
-# while True:
-#  y=int(input("enter the number"))
-#  if y>0:    
-#   break
-#  else:
-#   print("enter the number greater than 0")
+while True:
+ y=int(input("enter the number"))
+ if y>0:    
+  break
+ else:
+  print("enter the number greater than 0")
 
 
-# #NUMBER CHECK 
-# number=int(input("enter the number"))
+#NUMBER CHECK 
+number=int(input("enter the number"))
 
-# if number%2==0:
-#       print ("the number is even ")
-# else :
-#       print("the number is odd")
+if number%2==0:
+      print ("the number is even ")
+else :
+      print("the number is odd")
 
-# #NUMBER COUNTDOWN
-# mynumber=int(input("enter the number"))
-# if mynumber>1:
-#       print(mynumber)
-#       while mynumber>1: 
-#             mynumber=mynumber-1
-#             print (mynumber)
-#       print("done!")
+#NUMBER COUNTDOWN
+mynumber=int(input("enter the number"))
+if mynumber>1:
+      print(mynumber)
+      while mynumber>1: 
+            mynumber=mynumber-1
+            print (mynumber)
+      print("done!")
 
-# else:
-#       print ("enter the number greater than 1")
+else:
+      print ("enter the number greater than 1")
 
-# #PASSWORD CHECKER
-# passkey="python@123"
+#PASSWORD CHECKER
+passkey="python@123"
 
-# while True: 
-#  password=input("enter your password ")   
-#  if passkey==password:  
-#     print("access granted")
-#     break
-#  else:
-#        print ("enter the correct password")
+while True: 
+ password=input("enter your password ")   
+ if passkey==password:  
+    print("access granted")
+    break
+ else:
+       print ("enter the correct password")
  
 
-# #HAPPY BIRTHDAY
-# def happy_birthday(name,age):
-#      print(f"happy birthay {name}") 
-#      print(f"happy birthay to you ") 
-#      print(f"you are {age}years old ") 
-#      print("congratulations")
+#HAPPY BIRTHDAY
+def happy_birthday(name,age):
+     print(f"happy birthay {name}") 
+     print(f"happy birthay to you ") 
+     print(f"you are {age}years old ") 
+     print("congratulations")
      
      
-# birthday={
-#       "name1":{"name":"jack" ,"age":23},
-#       "name2":{"name":"joe" ,"age":22},
-#       "name3":{"name":"kelly" ,"age":24}
-#                }
+birthday={
+      "name1":{"name":"jack" ,"age":23},
+      "name2":{"name":"joe" ,"age":22},
+      "name3":{"name":"kelly" ,"age":24}
+               }
 
-# for name in birthday.values():
+for name in birthday.values():
       
-#  happy_birthday(name["name"] , name["age"])
+ happy_birthday(name["name"] , name["age"])
  
  
  #	Write a program that checks whether a
