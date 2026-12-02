@@ -31,10 +31,15 @@ def main ():
     meow(number)
     
 def call_number():
-        y=int(input("eneter the number of times you wanttha catto meow"))
+     
         while True:
-         if y>0:
-            return y
+            y=int(input("eneter the number of times you wanttha catto meow"))
+            if y>0:
+                 return y
+                
+            else:
+                
+            
         
 def meow(number):
     for y in range(number):

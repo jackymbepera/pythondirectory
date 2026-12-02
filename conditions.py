@@ -20,20 +20,20 @@ if n % 2==0:
 else:
     print("the number is odd")
     
-    
-    def main():
-       n=int(input("enter the number"))
-       if is_even(n)==True:
-         print("the number is even")
-       else :
-            print("the number is odd")
-            
-    def is_even(m):
-        if m % 2==0:
-         return True
-        else:
-         return False
-     
-    main()
+
+def main():
+ n=int(input("enter the number"))
+ if is_even(n)==True:
+    print("the number is even")
+ else :
+        print("the number is odd")
+        
+def is_even(m):
+    if m % 2==0:
+     return True
+    else:
+     return False
+
+main()
         
                  
