@@ -29,28 +29,28 @@
 # else:
 #       print ("enter the number greater than 1")
 
-#PASSWORD CHECKER
-import time
-passkey="python@123"
-count=0
+# #PASSWORD CHECKER
+# import time
+# passkey="python@123"
+# count=0
 
-while True:
-   password=input("enter your password ")   
-   if passkey==password:  
-           print("access granted")
+# while True:
+#    password=input("enter your password ")   
+#    if passkey==password:  
+#            print("access granted")
    
         
        
-   else:
-        count += 1
-        print("Incorrect password")
-        print("Attempts remaining:", 3 - count)
+#    else:
+#         count += 1
+#         print("Incorrect password")
+#         print("Attempts remaining:", 3 - count)
         
-   if count==3:
-     print("acount is locked ,try again after a minute")
-     time.sleep(60)
-     count=0
-     print("you may now try again to enter your password")
+#    if count==3:
+#      print("acount is locked ,try again after a minute")
+#      time.sleep(60)
+#      count=0
+#      print("you may now try again to enter your password")
  
 
 # #HAPPY BIRTHDAY
@@ -114,6 +114,18 @@ while True:
 #                     answer=first_number/second_number
 #        else:
 #              break
+
+#EXCEPTION HANDLING
+try:
+ number1=int(input("enter the first number"))
+ number2=int(input("enter the second number"))
+except ValueError:
+  print("enter the integers")
+try:
+ answer=number1/number2
+ print (f"the answer is {answer}")
+except ZeroDivisionError:
+  print("dividing by zero is mathematically undifined")
       
       
 
